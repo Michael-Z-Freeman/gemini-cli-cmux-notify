@@ -1,0 +1,29 @@
+{
+  "hooks": {
+    "Notification": [
+      {
+        "matcher": "ToolPermission",
+        "hooks": [
+          {
+            "type": "command",
+            "name": "cmux-notify-permission",
+            "command": "/home/USER/.gemini/hooks/cmux-notify.sh permission",
+            "timeout": 5000
+          }
+        ]
+      }
+    ],
+    "AfterAgent": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "name": "cmux-notify-turn",
+            "command": "/home/USER/.gemini/hooks/cmux-notify.sh turn-end",
+            "timeout": 5000
+          }
+        ]
+      }
+    ]
+  }
+}
